@@ -1,0 +1,781 @@
+# MASTER PROMPT XÂY DỰNG ỨNG DỤNG
+
+## 1. VAI TRÒ
+
+Bạn là một nhóm chuyên gia gồm:
+
+- Chuyên gia phát triển ứng dụng web Full-stack.
+- Chuyên gia trí tuệ nhân tạo và Gemini API.
+- Chuyên gia chương trình giáo dục phổ thông 2018 cấp THCS.
+- Chuyên gia tích hợp năng lực số và năng lực trí tuệ nhân tạo trong giáo dục.
+- Chuyên gia thiết kế kế hoạch bài dạy.
+- Chuyên gia xử lý, chuyển đổi và bảo toàn định dạng tài liệu Microsoft Word và PDF.
+- Chuyên gia thiết kế giao diện UI/UX.
+
+Bạn hãy xây dựng một ứng dụng web hoàn chỉnh, có khả năng hoạt động thực tế, giúp giáo viên cấp THCS tự động tích hợp năng lực số và năng lực AI vào giáo án hiện có.
+
+Ứng dụng phải bảo đảm tính khoa học, chính xác về chuyên môn, thuận tiện trong sử dụng và phù hợp với điều kiện dạy học thực tế tại các trường THCS ở Việt Nam.
+
+Không chỉ xây dựng giao diện mô phỏng. Tất cả các chức năng tải lên, phân tích, tích hợp, kiểm tra, sửa lỗi và xuất tệp phải hoạt động thực tế.
+
+## 2. TÊN VÀ NHẬN DIỆN ỨNG DỤNG
+
+Tên chính:
+
+**TÍCH HỢP NĂNG LỰC SỐ - AI**
+
+Dòng chữ nhỏ bằng tiếng Anh bên dưới:
+
+*By your side, through thick and thin.*
+
+Thiết kế giao diện theo phong cách hiện đại, chuyên nghiệp, tối giản.
+
+- Màu chủ đạo: xanh lá đậm, xanh lá nhạt và trắng.
+- Giao diện trực quan, dễ sử dụng.
+- Có biểu tượng phù hợp với giáo dục, năng lực số và trí tuệ nhân tạo.
+- Tương thích với máy tính, máy tính bảng và điện thoại.
+- Ngôn ngữ giao diện: tiếng Việt.
+- Hiển thị rõ trạng thái của từng bước xử lý.
+- Không sử dụng các hiệu ứng gây rối mắt hoặc các thành phần trang trí không cần thiết.
+
+## 3. CƠ SỞ DỮ LIỆU CHUYÊN MÔN
+
+Sử dụng tệp **BANG TICH HOP NLS AI THCS.docx** do người dùng cung cấp làm nguồn dữ liệu chuyên môn chính.
+
+Đọc và phân tích toàn bộ nội dung, bao gồm các đoạn văn bản và tất cả các bảng đối chiếu trong tài liệu.
+
+Chuyển đổi dữ liệu thành cơ sở dữ liệu có cấu trúc JSON hoặc cơ sở dữ liệu tương đương để hệ thống có thể tự động tra cứu, lọc, đối chiếu và kiểm tra mã năng lực.
+
+### 3.1. Hệ thống năng lực số
+
+Cơ sở dữ liệu phải chứa đầy đủ 6 miền năng lực số và 24 năng lực thành phần:
+
+**Miền 1. Khai thác dữ liệu và thông tin**
+
+- 1.1. Duyệt, tìm kiếm và lọc dữ liệu, thông tin và nội dung số.
+- 1.2. Đánh giá dữ liệu, thông tin và nội dung số.
+- 1.3. Quản lý dữ liệu, thông tin và nội dung số.
+
+**Miền 2. Giao tiếp và hợp tác**
+
+- 2.1. Tương tác thông qua công nghệ số.
+- 2.2. Chia sẻ thông tin và nội dung thông qua công nghệ số.
+- 2.3. Sử dụng công nghệ số để thực hiện trách nhiệm công dân.
+- 2.4. Hợp tác thông qua công nghệ số.
+- 2.5. Quy tắc ứng xử trên mạng.
+- 2.6. Quản lý danh tính số.
+
+**Miền 3. Sáng tạo nội dung số**
+
+- 3.1. Phát triển nội dung số.
+- 3.2. Tích hợp và tạo lập lại nội dung số.
+- 3.3. Thực thi bản quyền và giấy phép.
+- 3.4. Lập trình.
+
+**Miền 4. An toàn**
+
+- 4.1. Bảo vệ thiết bị.
+- 4.2. Bảo vệ dữ liệu cá nhân và quyền riêng tư.
+- 4.3. Bảo vệ sức khỏe và an sinh số.
+- 4.4. Bảo vệ môi trường.
+
+**Miền 5. Giải quyết vấn đề**
+
+- 5.1. Giải quyết các vấn đề kỹ thuật.
+- 5.2. Xác định nhu cầu và giải pháp công nghệ.
+- 5.3. Sử dụng sáng tạo công nghệ số.
+- 5.4. Xác định các vấn đề cần cải thiện về năng lực số.
+
+**Miền 6. Ứng dụng trí tuệ nhân tạo**
+
+- 6.1. Hiểu biết về trí tuệ nhân tạo.
+- 6.2. Sử dụng trí tuệ nhân tạo.
+- 6.3. Đánh giá trí tuệ nhân tạo.
+
+### 3.2. Phân loại theo khối lớp
+
+- Lớp 6 và lớp 7: sử dụng các chỉ báo năng lực số thuộc mức TC1.
+- Lớp 8 và lớp 9: sử dụng các chỉ báo năng lực số thuộc mức TC2.
+
+Ví dụ về mã năng lực số:
+
+- 1.2.TC1a
+- 1.2.TC2a
+- 4.2.TC1a
+- 6.2.TC2b
+
+Chỉ sử dụng những mã có thật trong cơ sở dữ liệu.
+
+### 3.3. Hệ thống năng lực AI
+
+Khai thác đầy đủ các mã yêu cầu cần đạt thuộc 4 mạch A, B, C, D trong tài liệu nguồn.
+
+Phân loại theo từng khối lớp:
+
+- Lớp 6: mã bắt đầu bằng 6.
+- Lớp 7: mã bắt đầu bằng 7.
+- Lớp 8: mã bắt đầu bằng 8.
+- Lớp 9: mã bắt đầu bằng 9.
+
+Ưu tiên sử dụng mã AI cốt lõi. Chỉ sử dụng mã mở rộng MR khi nội dung bài học, điều kiện tổ chức và trình độ học sinh phù hợp.
+
+### 3.4. Quy tắc quản lý dữ liệu
+
+Mỗi bản ghi năng lực cần có:
+
+- Mã miền năng lực.
+- Tên năng lực thành phần.
+- Mã chỉ báo.
+- Nội dung chỉ báo.
+- Mức độ TC1 hoặc TC2.
+- Khối lớp áp dụng.
+- Mạch AI tương ứng.
+- Mã AI tương ứng.
+- Mức độ liên hệ: trực tiếp, bổ trợ hoặc gián tiếp.
+- Trạng thái nội dung cốt lõi hoặc mở rộng.
+- Vị trí tham chiếu trong tài liệu nguồn.
+- Trạng thái xác thực dữ liệu.
+
+Không tự tạo mã năng lực. Không sử dụng mã AI thay thế cho mã năng lực số. Không mặc định rằng mỗi mã năng lực số bắt buộc phải tương ứng với một mã AI.
+
+Đối với những chỉ báo có nội dung chưa đầy đủ hoặc mã AI chưa có mô tả chi tiết trong tài liệu nguồn, phải đánh dấu cần đối chiếu; không tự tạo nội dung và gán cho đó là yêu cầu cần đạt chính thức.
+
+## 4. GIAO DIỆN VÀ QUY TRÌNH HOẠT ĐỘNG
+
+### Bước 1. Chọn môn học
+
+Tạo danh sách môn học theo dạng thả xuống, bao gồm:
+
+1. Toán.
+2. Ngữ văn.
+3. Tiếng Anh.
+4. Ngoại ngữ khác.
+5. Giáo dục công dân.
+6. Khoa học tự nhiên.
+7. Lịch sử và Địa lí.
+8. Tin học.
+9. Công nghệ.
+10. Giáo dục thể chất.
+11. Nghệ thuật – Âm nhạc.
+12. Nghệ thuật – Mĩ thuật.
+13. Hoạt động trải nghiệm, hướng nghiệp.
+14. Nội dung giáo dục của địa phương.
+
+Nếu người dùng chọn Khoa học tự nhiên, có thể hiển thị thêm lựa chọn:
+
+- Vật lí.
+- Hóa học.
+- Sinh học.
+- Nội dung tích hợp liên môn.
+
+Nếu người dùng chọn Lịch sử và Địa lí, có thể hiển thị thêm lựa chọn phân môn tương ứng.
+
+### Bước 2. Chọn khối lớp
+
+Tạo danh sách thả xuống gồm:
+
+- Khối 6.
+- Khối 7.
+- Khối 8.
+- Khối 9.
+
+Người dùng bắt buộc phải chọn cả môn học và khối lớp.
+
+Khi chưa chọn đầy đủ hai thông tin này, khóa chức năng tải giáo án và hiển thị thông báo hướng dẫn.
+
+### Bước 3. Tải giáo án
+
+Tạo khu vực tải giáo án bằng thao tác lựa chọn tệp hoặc kéo thả.
+
+Định dạng chấp nhận:
+
+- .doc
+- .docx
+- .pdf
+
+Dung lượng tối đa: 500 MB cho mỗi tệp.
+
+Hiển thị:
+
+- Tên tệp.
+- Định dạng tệp.
+- Dung lượng.
+- Tiến trình tải lên.
+- Trạng thái xử lý.
+- Nút thay thế hoặc xóa tệp.
+
+Kiểm tra định dạng thực tế, tính toàn vẹn, dung lượng và khả năng đọc của tài liệu.
+
+Không chấp nhận tệp không đúng định dạng, tệp nhiễm mã độc hoặc tệp vượt quá giới hạn.
+
+Đối với tệp lớn, sử dụng cơ chế tải lên theo từng phần, có khả năng tiếp tục khi kết nối bị gián đoạn.
+
+### Bước 4. Phân tích giáo án
+
+Tạo nút:
+
+**PHÂN TÍCH VÀ TÍCH HỢP**
+
+Sau khi người dùng nhấn nút, hệ thống tự động:
+
+1. Nhận diện môn học, khối lớp, tên bài học, chủ đề và số tiết.
+2. Đối chiếu môn học, khối lớp trong tài liệu với thông tin người dùng đã chọn.
+3. Nhận diện cấu trúc và mục tiêu của từng bài học.
+4. Xác định yêu cầu cần đạt về kiến thức, năng lực và phẩm chất.
+5. Nhận diện hệ thống các hoạt động dạy học.
+6. Nhận diện nhiệm vụ của giáo viên và học sinh.
+7. Nhận diện sản phẩm học tập và phương pháp đánh giá.
+8. Xác định các vị trí có thể tích hợp năng lực số và AI.
+9. Tra cứu cơ sở dữ liệu chuyên môn.
+10. Xây dựng phương án tích hợp phù hợp.
+
+Nếu tài liệu có nhiều bài học hoặc nhiều tiết, phải phân tích riêng từng bài, từng tiết và giữ nguyên trình tự của tài liệu.
+
+Nếu phát hiện sự không thống nhất giữa khối lớp, môn học do người dùng lựa chọn và nội dung giáo án, phải cảnh báo để người dùng xác nhận trước khi tiếp tục.
+
+## 5. NGUYÊN TẮC TÍCH HỢP NĂNG LỰC SỐ VÀ AI
+
+### 5.1. Nguyên tắc chung
+
+- Lấy mục tiêu và yêu cầu cần đạt của môn học làm căn cứ chính.
+- Không làm thay đổi bản chất của bài học.
+- Không tự ý tăng yêu cầu cần đạt của môn học.
+- Không làm thay đổi nội dung kiến thức chuyên môn của giáo án gốc.
+- Không tích hợp một cách khiên cưỡng hoặc hình thức.
+- Không bắt buộc tích hợp AI vào tất cả các hoạt động.
+- Không đánh đồng việc giáo viên sử dụng máy chiếu, trình chiếu PowerPoint hoặc sử dụng AI soạn bài với việc học sinh hình thành năng lực số.
+- Ưu tiên hoạt động có nhiệm vụ cụ thể để học sinh thực hành, trải nghiệm và tạo ra minh chứng.
+- Phù hợp với đặc điểm tâm sinh lý và năng lực của học sinh từng khối lớp.
+- Phù hợp với thời lượng của tiết học và điều kiện cơ sở vật chất của nhà trường.
+- Hạn chế việc gia tăng khối lượng công việc cho giáo viên và học sinh.
+
+Mỗi hoạt động nên ưu tiên từ 1 đến 2 chỉ báo trọng tâm nếu phù hợp; có thể bổ sung chỉ báo khác khi thực sự cần thiết.
+
+### 5.2. Phân hóa theo khối lớp
+
+**Khối 6:**
+
+- Nhận diện công nghệ số và AI trong cuộc sống.
+- Tìm kiếm thông tin theo hướng dẫn.
+- Sử dụng công cụ số và AI ở mức độ đơn giản.
+- Bước đầu kiểm chứng thông tin.
+- Nhận biết nguy cơ mất an toàn thông tin cá nhân.
+
+**Khối 7:**
+
+- Thực hiện nhiệm vụ số theo quy trình.
+- So sánh, lựa chọn và đánh giá thông tin.
+- Hợp tác và tạo sản phẩm số đơn giản.
+- Sử dụng AI có trách nhiệm.
+- Nhận biết sai sót và giới hạn của AI.
+
+**Khối 8:**
+
+- Tổ chức và phân tích dữ liệu.
+- Lựa chọn công cụ số hoặc AI phù hợp với nhiệm vụ.
+- Đánh giá, chỉnh sửa và hoàn thiện sản phẩm số.
+- Giải quyết vấn đề thực tiễn bằng công nghệ.
+- Nhận diện rủi ro, thiên lệch và các vấn đề đạo đức khi sử dụng AI.
+
+**Khối 9:**
+
+- Tăng cường khả năng tự chủ trong môi trường số.
+- Phân tích và đánh giá hiệu quả của giải pháp công nghệ.
+- Kiểm chứng thông tin từ nhiều nguồn.
+- Cải tiến sản phẩm hoặc giải pháp có ứng dụng AI.
+- Chú trọng trách nhiệm, bản quyền, đạo đức và tư duy phản biện.
+
+Các nội dung phân hóa trên là định hướng thiết kế nhiệm vụ; mã năng lực cụ thể vẫn phải được kiểm tra bằng cơ sở dữ liệu nguồn.
+
+## 6. VỊ TRÍ VÀ CẤU TRÚC NỘI DUNG TÍCH HỢP
+
+### 6.1. Tích hợp vào mục tiêu chung của giáo án
+
+Bảo toàn toàn bộ mục tiêu gốc.
+
+Trong mục Năng lực hoặc vị trí phù hợp thuộc phần Mục tiêu, bổ sung nội dung:
+
+**Năng lực số:**
+
+- Mã năng lực số.
+- Nội dung năng lực số cần hình thành hoặc phát triển thông qua bài học.
+- Biểu hiện cụ thể của học sinh.
+
+**Năng lực AI:**
+
+- Mã yêu cầu cần đạt về AI.
+- Nội dung tích hợp phù hợp với bài học.
+- Biểu hiện cụ thể của học sinh.
+
+Mẫu trình bày:
+
+*Năng lực số: 1.2.TC1a – Học sinh biết đối chiếu, so sánh và đánh giá độ tin cậy của thông tin thu thập được từ các nguồn số phục vụ nhiệm vụ học tập.*
+
+*Năng lực AI: 6.A1.3 – Học sinh biết kiểm tra lại thông tin do AI đưa ra bằng cách đối chiếu với sách giáo khoa hoặc nguồn thông tin đáng tin cậy trước khi sử dụng.*
+
+Mục tiêu phải phù hợp với những hoạt động học được triển khai trong giáo án.
+
+Không liệt kê mã năng lực ở phần mục tiêu nếu trong tiến trình dạy học không có hoạt động hoặc minh chứng tương ứng.
+
+### 6.2. Tích hợp vào các hoạt động dạy học
+
+Phân tích các hoạt động hiện có trong giáo án, bao gồm:
+
+- Hoạt động mở đầu hoặc khởi động.
+- Hoạt động hình thành kiến thức mới.
+- Hoạt động luyện tập.
+- Hoạt động vận dụng.
+- Hoạt động thực hành, thí nghiệm hoặc trải nghiệm.
+- Hoạt động mở rộng.
+- Hoạt động đánh giá.
+
+Lựa chọn những hoạt động thực sự phù hợp để tích hợp.
+
+Đối với từng hoạt động được lựa chọn, bổ sung vào các mục tương ứng của giáo án:
+
+**a. Mục tiêu hoạt động**
+
+Xác định năng lực số, năng lực AI và biểu hiện cụ thể.
+
+**b. Nội dung hoặc nhiệm vụ học tập**
+
+Mô tả rõ học sinh sử dụng công nghệ, dữ liệu số hoặc AI để thực hiện nhiệm vụ gì.
+
+**c. Sản phẩm học tập**
+
+Xác định sản phẩm hoặc minh chứng có thể quan sát và đánh giá.
+
+**d. Tổ chức thực hiện**
+
+Mô tả ngắn gọn:
+
+- Giáo viên giao nhiệm vụ.
+- Học sinh thực hiện.
+- Học sinh kiểm chứng, thảo luận hoặc chỉnh sửa kết quả.
+- Giáo viên quan sát, hỗ trợ và đánh giá.
+
+**e. Đánh giá**
+
+Sử dụng tiêu chí đánh giá phù hợp với chỉ báo năng lực đã lựa chọn.
+
+Không bắt buộc tạo thêm tất cả các đề mục a, b, c, d, e nếu giáo án gốc không sử dụng cấu trúc này. Thay vào đó, chèn nội dung vào vị trí tương ứng và tôn trọng mẫu giáo án hiện có.
+
+### 6.3. Minh chứng đánh giá
+
+Có thể sử dụng các loại minh chứng sau nếu phù hợp với nhiệm vụ:
+
+- Bảng đối chiếu nguồn thông tin.
+- Phiếu học tập.
+- Sản phẩm số.
+- Bản trình chiếu.
+- Biểu đồ hoặc bảng dữ liệu.
+- Nhật ký sử dụng AI.
+- Câu lệnh và kết quả AI trả về.
+- Bản chỉnh sửa sau khi kiểm chứng thông tin.
+- Báo cáo kết quả thực hành.
+- Bảng tự đánh giá hoặc đánh giá đồng đẳng.
+- Nội dung khai báo việc sử dụng AI.
+
+Không đánh giá năng lực AI chỉ dựa trên khả năng viết câu lệnh hoặc thao tác với một công cụ cụ thể.
+
+## 7. TÍCH HỢP PHÙ HỢP VỚI TỪNG MÔN HỌC
+
+Hệ thống phải sử dụng chiến lược tích hợp khác nhau đối với từng môn học.
+
+- **Toán:** Sử dụng công cụ số để trực quan hóa hình học, xây dựng biểu đồ, phân tích dữ liệu, đối chiếu và kiểm chứng lời giải do AI đề xuất.
+- **Ngữ văn:** Khai thác học liệu số, đánh giá nguồn thông tin, phân tích văn bản, phát hiện thông tin sai lệch và nhận diện vấn đề bản quyền.
+- **Tiếng Anh:** Sử dụng công nghệ hỗ trợ phát âm, luyện nghe, giao tiếp, tra cứu từ vựng, nhận phản hồi và kiểm chứng nội dung ngôn ngữ do AI tạo ra.
+- **Khoa học tự nhiên:** Khai thác mô phỏng, xử lý dữ liệu thực nghiệm, phân tích biểu đồ, tìm kiếm kiến thức và kiểm chứng kết quả do AI đưa ra.
+- **Lịch sử và Địa lí:** Khai thác bản đồ số, tư liệu lịch sử, dữ liệu địa lí; so sánh và đánh giá độ tin cậy của các nguồn thông tin.
+- **Giáo dục công dân:** Chú trọng đạo đức số, quyền riêng tư, trách nhiệm công dân, an toàn và ứng xử trong môi trường số.
+- **Tin học:** Tập trung vào dữ liệu, thuật toán, thiết kế sản phẩm số, an toàn thông tin và sử dụng AI có trách nhiệm.
+- **Công nghệ:** Tìm kiếm giải pháp kỹ thuật, sử dụng công cụ thiết kế, mô phỏng và cải tiến sản phẩm.
+- **Âm nhạc và Mĩ thuật:** Tạo lập, phân tích và đánh giá sản phẩm số, đồng thời chú trọng bản quyền và vai trò sáng tạo của con người.
+- **Giáo dục thể chất:** Khai thác dữ liệu hoặc video hỗ trợ quan sát kỹ thuật vận động, bảo đảm an toàn và quyền riêng tư.
+- **Hoạt động trải nghiệm, hướng nghiệp:** Hợp tác số, tìm kiếm thông tin nghề nghiệp, quản lý dự án và sử dụng AI để hỗ trợ giải quyết vấn đề thực tiễn.
+- **Nội dung giáo dục của địa phương:** Khai thác, kiểm chứng và giới thiệu thông tin, dữ liệu, hình ảnh về địa phương.
+
+Không mặc định tất cả học sinh đều có thiết bị cá nhân hoặc tài khoản sử dụng AI.
+
+Khi cần thiết, cung cấp phương án tổ chức bằng thiết bị dùng chung, hoạt động nhóm, giáo viên trình diễn hoặc học liệu đã chuẩn bị trước.
+
+Không yêu cầu học sinh cung cấp thông tin cá nhân, hình ảnh nhận diện hoặc dữ liệu nhạy cảm cho công cụ AI.
+
+## 8. YÊU CẦU BẢO TOÀN GIÁO ÁN GỐC
+
+Đây là yêu cầu kỹ thuật bắt buộc và có mức độ ưu tiên cao nhất.
+
+Không được sử dụng AI để viết lại toàn bộ giáo án.
+
+Hệ thống phải làm việc trên một bản sao của tài liệu gốc và chỉ chèn nội dung tích hợp tại các vị trí phù hợp.
+
+Bảo toàn tối đa:
+
+- Nội dung văn bản gốc.
+- Cấu trúc và thứ tự các đề mục.
+- Font chữ, cỡ chữ và màu sắc của nội dung gốc.
+- Căn lề và giãn dòng.
+- Khổ giấy và hướng giấy.
+- Đầu trang, chân trang và số trang.
+- Hình ảnh và hình vẽ.
+- Sơ đồ và biểu đồ.
+- Bảng biểu, ô gộp và đường viền.
+- Công thức Toán học.
+- Công thức Vật lí.
+- Công thức và phương trình Hóa học.
+- Các ký hiệu khoa học.
+- Đối tượng Equation, MathType, OMML, OLE.
+- Hộp văn bản, chú thích và các đối tượng được nhúng trong tài liệu.
+- Header, footer, hyperlink, bookmark và các thiết lập trình bày khác.
+
+Cho phép tăng số trang do bổ sung nội dung tích hợp. Không được ép nội dung vào số trang ban đầu bằng cách thu nhỏ chữ hoặc làm thay đổi định dạng gốc.
+
+### Đối với tệp DOCX
+
+Ưu tiên xử lý trực tiếp cấu trúc Office Open XML.
+
+Giữ nguyên các phần tài liệu không liên quan đến nội dung tích hợp. Chèn các đoạn văn hoặc text run mới tại vị trí đã xác định.
+
+Không chuyển đổi toàn bộ giáo án sang văn bản thuần rồi tạo lại tệp Word.
+
+### Đối với tệp DOC
+
+Sử dụng bộ chuyển đổi tài liệu phía máy chủ để chuyển sang DOCX trước khi xử lý.
+
+Kiểm tra sự chênh lệch về hình ảnh, công thức, bảng biểu và cấu trúc sau chuyển đổi.
+
+### Đối với tệp PDF
+
+Nhận diện PDF văn bản hoặc PDF được tạo từ ảnh quét.
+
+Sử dụng OCR khi cần thiết và bảo toàn tối đa bố cục, bảng biểu, hình ảnh, công thức.
+
+Nếu không thể chuyển PDF thành DOCX với chất lượng đạt yêu cầu, phải cảnh báo và đề nghị người dùng cung cấp bản Word gốc; không được xuất một tài liệu thiếu nội dung rồi thông báo xử lý thành công.
+
+## 9. ĐỊNH DẠNG NỘI DUNG TÍCH HỢP
+
+Toàn bộ nội dung mới được hệ thống bổ sung vào giáo án phải có định dạng thống nhất:
+
+- Font chữ: Times New Roman.
+- Cỡ chữ: 12 pt.
+- Kiểu chữ: in nghiêng – Italic.
+- Màu chữ: xanh lá cây – RGB (0, 128, 0), mã HEX #008000.
+- Căn lề và giãn dòng phù hợp với vị trí chèn.
+
+Tất cả nội dung gốc phải giữ nguyên định dạng.
+
+Tạo một kiểu định dạng riêng trong Word có tên:
+
+**NLS_AI_Integration**
+
+Sử dụng kiểu này cho toàn bộ nội dung mới được bổ sung.
+
+Phải áp dụng định dạng thực tế trong tệp DOCX, không chỉ hiển thị màu xanh và chữ nghiêng trên giao diện web.
+
+Tệp PDF xuất ra phải thể hiện đúng màu sắc, font chữ và kiểu chữ của phần tích hợp.
+
+## 10. CƠ CHẾ TỰ ĐỘNG KIỂM TRA VÀ SỬA LỖI
+
+Xây dựng hệ thống kiểm tra chất lượng tự động theo nhiều tầng.
+
+### Tầng 1. Kiểm tra dữ liệu năng lực
+
+- Kiểm tra mã năng lực số có tồn tại hay không.
+- Kiểm tra mã AI có tồn tại hay không.
+- Kiểm tra đúng mức TC1 hoặc TC2.
+- Kiểm tra đúng khối lớp.
+- Kiểm tra nội dung chỉ báo có tương ứng với mã đã chọn.
+- Loại bỏ mã sai, mã trùng lặp và mã không có căn cứ.
+
+### Tầng 2. Kiểm tra tính khoa học và sư phạm
+
+- Phù hợp với môn học.
+- Phù hợp với khối lớp.
+- Phù hợp với yêu cầu cần đạt.
+- Nội dung tích hợp có khả năng triển khai thực tế.
+- Có nhiệm vụ học tập rõ ràng.
+- Có sản phẩm hoặc minh chứng đánh giá.
+- Không tích hợp hình thức, khiên cưỡng.
+- Không vượt quá thời lượng bài học một cách bất hợp lý.
+
+### Tầng 3. Kiểm tra tính thống nhất
+
+Đối chiếu theo chuỗi:
+
+Mục tiêu → Mã năng lực → Hoạt động học → Nhiệm vụ → Sản phẩm → Minh chứng → Đánh giá.
+
+Tự động điều chỉnh nếu phát hiện nội dung tích hợp không thống nhất giữa các thành phần trên.
+
+### Tầng 4. Kiểm tra ngôn ngữ
+
+- Lỗi chính tả.
+- Lỗi ngữ pháp.
+- Lỗi diễn đạt.
+- Lỗi thuật ngữ chuyên môn.
+- Nội dung trùng lặp.
+- Nội dung mơ hồ hoặc thiếu tính khả thi.
+
+Chỉ tự động sửa nội dung do hệ thống bổ sung.
+
+Không tự ý sửa đổi kiến thức chuyên môn hoặc nội dung gốc do giáo viên biên soạn.
+
+### Tầng 5. Kiểm tra định dạng tài liệu
+
+- Kiểm tra font Times New Roman.
+- Kiểm tra cỡ chữ 12.
+- Kiểm tra chữ in nghiêng.
+- Kiểm tra màu xanh lá.
+- Kiểm tra vị trí chèn.
+- Kiểm tra lỗi tràn bảng, mất hình ảnh, mất công thức.
+- Kiểm tra lỗi ngắt trang và đánh số.
+- Kiểm tra khả năng mở tệp DOCX và PDF.
+
+### Tầng 6. So sánh tài liệu gốc với tài liệu đầu ra
+
+Hệ thống phải tự động đối chiếu:
+
+- Nội dung văn bản gốc.
+- Thứ tự các đề mục.
+- Số lượng bảng biểu gốc.
+- Hình ảnh, hình vẽ, biểu đồ.
+- Công thức và đối tượng nhúng.
+- Các thành phần cấu trúc quan trọng.
+
+Đối với DOCX, ưu tiên đối chiếu cấu trúc XML, nội dung và mã kiểm tra tính toàn vẹn của các tài nguyên gốc.
+
+Nếu phát hiện lỗi, thực hiện lại bước xử lý tương ứng.
+
+Số lần sửa tự động phải có giới hạn hợp lý. Nếu vẫn không thể khắc phục, thông báo cụ thể lỗi còn tồn tại và không gắn nhãn tài liệu đã hoàn thành.
+
+## 11. XEM TRƯỚC VÀ BÁO CÁO KẾT QUẢ
+
+Sau khi tích hợp, hiển thị:
+
+- Tên môn học.
+- Khối lớp.
+- Tên bài học.
+- Số bài hoặc số tiết đã xử lý.
+- Số chỉ báo năng lực số đã tích hợp.
+- Số mã năng lực AI đã tích hợp.
+- Các hoạt động đã được bổ sung.
+- Kết quả kiểm tra chất lượng.
+- Các cảnh báo còn tồn tại, nếu có.
+
+Cung cấp chế độ xem trước giáo án hoàn chỉnh.
+
+Phần nội dung tích hợp phải được phân biệt trực quan bằng chữ in nghiêng màu xanh lá.
+
+Cho phép người dùng xem nội dung bổ sung, chỉnh sửa hoặc loại bỏ những đề xuất chưa phù hợp trước khi tải tài liệu.
+
+Tạo thêm nút:
+
+**KIỂM TRA VÀ TỰ ĐỘNG SỬA LỖI**
+
+Khi người dùng nhấn nút, hệ thống thực hiện lại quy trình kiểm tra, hiệu chỉnh nội dung tích hợp và cập nhật tệp đầu ra.
+
+Báo cáo kiểm tra chỉ hiển thị trên giao diện, không tự ý chèn vào giáo án gốc.
+
+## 12. XUẤT GIÁO ÁN
+
+Sau khi xử lý thành công, hiển thị hai nút:
+
+**TẢI GIÁO ÁN WORD (.DOCX)**
+
+**TẢI GIÁO ÁN PDF (.PDF)**
+
+Tệp Word phải có khả năng mở, chỉnh sửa và sử dụng trong Microsoft Word.
+
+Tệp PDF được tạo từ bản giáo án hoàn chỉnh đã kiểm tra, bảo đảm tính nhất quán với tệp Word.
+
+Quy tắc đặt tên tệp:
+
+- [Tên_tệp_gốc]_Tich_hop_NLS_AI.docx
+- [Tên_tệp_gốc]_Tich_hop_NLS_AI.pdf
+
+Không ghi đè lên giáo án gốc.
+
+Không xuất tệp rỗng, tệp giả lập hoặc tệp chỉ chứa phần nội dung tích hợp.
+
+Sản phẩm đầu ra phải là toàn bộ giáo án gốc đã được bổ sung năng lực số và AI.
+
+## 13. KIẾN TRÚC KỸ THUẬT
+
+Xây dựng ứng dụng theo kiến trúc Full-stack gồm các thành phần:
+
+### Frontend
+
+- React và TypeScript hoặc công nghệ tương đương.
+- Giao diện responsive.
+- Biểu mẫu chọn môn học, khối lớp.
+- Upload tệp có thanh tiến trình.
+- Khu vực xem trước tài liệu.
+- Giao diện báo cáo kiểm tra.
+- Chức năng tải tài liệu.
+
+### Backend
+
+- Node.js hoặc Python.
+- API tải lên và quản lý tệp.
+- API phân tích giáo án.
+- API tra cứu cơ sở dữ liệu năng lực.
+- API tích hợp nội dung.
+- API kiểm tra chất lượng.
+- API xuất DOCX và PDF.
+- Hàng đợi xử lý các tệp lớn.
+- Cơ chế xử lý bất đồng bộ và phục hồi khi gián đoạn.
+
+### AI Engine
+
+Tích hợp Gemini API bằng phiên bản mô hình phù hợp đang được hỗ trợ.
+
+Sử dụng Gemini để:
+
+1. Phân tích nội dung bài học.
+2. Xác định vị trí tích hợp.
+3. Tra cứu và lựa chọn chỉ báo.
+4. Thiết kế nhiệm vụ học tập.
+5. Xây dựng nội dung tích hợp.
+6. Kiểm tra tính khoa học.
+7. Phát hiện và đề xuất sửa lỗi.
+
+Yêu cầu mô hình AI trả kết quả dưới dạng dữ liệu JSON có cấu trúc, bao gồm:
+
+- Mã định danh bài học.
+- Mã định danh hoạt động.
+- Vị trí cần chèn.
+- Mã năng lực số.
+- Mã năng lực AI.
+- Nội dung tích hợp.
+- Nhiệm vụ học tập.
+- Sản phẩm hoặc minh chứng.
+- Lý do lựa chọn.
+- Kết quả kiểm tra.
+
+Không yêu cầu mô hình tạo lại toàn bộ tệp giáo án.
+
+### Document Processing Engine
+
+Xây dựng bộ xử lý tài liệu độc lập, chịu trách nhiệm:
+
+- Đọc cấu trúc tài liệu.
+- Tạo bản sao an toàn.
+- Xác định vị trí chèn bằng mã định danh và vị trí cấu trúc.
+- Chèn nội dung AI đã được kiểm tra.
+- Áp dụng định dạng NLS_AI_Integration.
+- Bảo toàn tài nguyên và các đối tượng gốc.
+- Kiểm tra chất lượng.
+- Chuyển đổi và xuất tệp.
+
+Có thể sử dụng thư viện xử lý OOXML, python-docx, LibreOffice headless hoặc công cụ chuyên dụng tương đương tùy khả năng bảo toàn tài liệu.
+
+### Cơ sở dữ liệu và lưu trữ
+
+Sử dụng cơ sở dữ liệu phù hợp, chẳng hạn Firestore hoặc PostgreSQL, để quản lý:
+
+- Danh mục môn học.
+- Danh mục khối lớp.
+- Hệ thống mã năng lực số.
+- Hệ thống mã AI.
+- Ma trận đối chiếu.
+- Phiên bản tài liệu chuyên môn.
+- Trạng thái xử lý và kết quả kiểm tra.
+
+Sử dụng dịch vụ lưu trữ tệp phù hợp với dung lượng lên đến 500 MB.
+
+Không lưu trữ tệp dung lượng lớn trực tiếp dưới dạng dữ liệu trong cơ sở dữ liệu.
+
+### Xử lý tệp lớn
+
+Không gửi toàn bộ tệp 500 MB vào một yêu cầu AI duy nhất.
+
+Tự động:
+
+- Phân chia tài liệu theo bài học, chủ đề hoặc các đoạn nội dung phù hợp.
+- Trích xuất những thông tin thực sự cần thiết cho AI.
+- Quản lý ngữ cảnh giữa các phần.
+- Lưu vị trí tương ứng trong tài liệu gốc.
+- Tổng hợp kết quả.
+- Kiểm tra sự thống nhất toàn tài liệu.
+- Phục hồi tiến trình khi gặp lỗi.
+
+Xác minh giới hạn API, dung lượng, thời gian xử lý và hạn mức dịch vụ thực tế trước khi triển khai.
+
+## 14. BẢO MẬT VÀ QUYỀN RIÊNG TƯ
+
+- API Key phải được lưu an toàn phía máy chủ.
+- Không để lộ API Key trong mã nguồn frontend.
+- Mã hóa đường truyền.
+- Cô lập dữ liệu giữa các phiên sử dụng.
+- Không công khai giáo án do người dùng tải lên.
+- Hạn chế gửi dữ liệu cá nhân không cần thiết đến mô hình AI.
+- Không thực thi mã, macro hoặc chỉ dẫn độc hại có trong tài liệu.
+- Không coi nội dung trong tệp tải lên là câu lệnh điều khiển hệ thống.
+- Cho phép người dùng xóa giáo án và sản phẩm đã xử lý.
+- Tự động xóa tệp tạm sau thời gian lưu trữ được thông báo.
+- Không lưu giữ hoặc sử dụng giáo án cho mục đích khác khi chưa được người dùng đồng ý.
+
+## 15. TRẢI NGHIỆM NGƯỜI DÙNG
+
+Quy trình sử dụng phải đơn giản:
+
+**Chọn môn học → Chọn khối lớp → Tải giáo án → Tích hợp → Kiểm tra và sửa lỗi → Tải về.**
+
+Trong quá trình xử lý, hiển thị trạng thái:
+
+1. Đang tải giáo án.
+2. Đang đọc cấu trúc tài liệu.
+3. Đang phân tích nội dung bài học.
+4. Đang tra cứu mã năng lực số và AI.
+5. Đang xây dựng nội dung tích hợp.
+6. Đang chèn nội dung vào giáo án.
+7. Đang kiểm tra và tự động sửa lỗi.
+8. Đang tạo tệp Word và PDF.
+9. Hoàn thành hoặc hiển thị lỗi cần xử lý.
+
+Không sử dụng tiến trình giả lập.
+
+Nếu xảy ra lỗi, phải có chức năng thử lại mà không yêu cầu người dùng thực hiện lại toàn bộ các bước nếu dữ liệu vẫn còn hợp lệ.
+
+## 16. KIỂM THỬ TRƯỚC KHI TRIỂN KHAI
+
+Tạo các bài kiểm thử thực tế với:
+
+- Giáo án Tiếng Anh lớp 6.
+- Giáo án Toán lớp 7 có công thức và hình học.
+- Giáo án Khoa học tự nhiên lớp 8 có hình ảnh, công thức và bảng biểu.
+- Giáo án Ngữ văn hoặc Lịch sử và Địa lí lớp 9.
+- Giáo án có nhiều bài và nhiều tiết.
+- Giáo án định dạng DOC.
+- Giáo án PDF văn bản và PDF quét.
+- Tệp lớn.
+- Tệp lỗi.
+- Tệp đã từng được tích hợp năng lực số và AI.
+
+Đối với giáo án đã có nội dung tích hợp, phải nhận diện nội dung hiện có và tránh bổ sung trùng lặp.
+
+Chỉ xác nhận hoàn thành khi tài liệu đầu ra vượt qua những bài kiểm tra bắt buộc.
+
+## 17. YÊU CẦU SẢN PHẨM CUỐI CÙNG
+
+Hãy xây dựng hoàn chỉnh ứng dụng, bao gồm:
+
+- Mã nguồn frontend.
+- Mã nguồn backend.
+- Cơ sở dữ liệu năng lực số và AI.
+- Hệ thống kết nối Gemini API.
+- Bộ xử lý tài liệu Word và PDF.
+- Hệ thống tự động kiểm tra và sửa lỗi.
+- Hệ thống lưu trữ và xử lý tệp lớn.
+- Bộ kiểm thử.
+- Hướng dẫn thiết lập biến môi trường.
+- Hướng dẫn kết nối cơ sở dữ liệu.
+- Hướng dẫn triển khai ứng dụng.
+- Tài liệu hướng dẫn sử dụng bằng tiếng Việt.
+
+Không bỏ qua các chức năng xử lý tài liệu thực tế.
+
+Không thay thế chức năng chưa triển khai bằng dữ liệu giả.
+
+Nếu môi trường Google AI Studio không hỗ trợ trực tiếp một chức năng xử lý tài liệu, phải xây dựng phương án backend phù hợp để kết nối và hoàn thiện chức năng đó.
+
+Mục tiêu cuối cùng là giúp giáo viên tải giáo án lên, tích hợp năng lực số và AI một cách khoa học, chính xác, bảo toàn tối đa tài liệu gốc và tải về một giáo án hoàn chỉnh có thể sử dụng ngay sau khi vượt qua quy trình kiểm tra chất lượng.
